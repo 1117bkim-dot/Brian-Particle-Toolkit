@@ -1,0 +1,41 @@
+PARTICLE STUDIO 0.8.0   |   BRIAN KIM
+
+1. Extract the entire ZIP. Open the Brian_Particle_Toolkit folder.
+2. Double-click Start_Studio_Windows.cmd and keep the console open.
+   Install 64-bit Python 3.12, 3.13 or 3.14 with the py launcher if needed.
+   First setup requires internet access. The app opens in your browser.
+3. Connect the USB eyepiece. Close standalone V-SCOPE and other camera apps.
+   In Studio choose V-SCOPE Live, then Start live. Allow camera access.
+   Select PC Camera or your USB microscope. Verify the 1920 x 1080 preview.
+   Try Chrome or Edge if the camera is missing. Check Windows camera permissions.
+4. Match the physical objective to the 4x, 10x, 40x or 100x button.
+   Select Micrometer. Focus the 1 mm / 100 slide and click Use for calibration.
+   Each fine gap is 10 micrometers. Check the dots on consecutive fine ticks.
+   A successful fit saves automatically. For a manual measurement choose
+   Freeze, Mark two ticks, enter the number of fine gaps, then Save scale.
+   Measure each lens once. Repeat after changing the camera or optics.
+5. Replace the slide with the sample and click Switch to particles.
+   For an already calibrated lens, start in Particles and select that lens.
+   Click Use for counting. Fill in the target and slide or session details.
+   Choose Open for review. Rulers, grid and preview zoom stay out of the PNG.
+6. Check all centers. Click to add or remove a center. Drag to move it.
+   Click a size row to see its span. Confirm review and click Save to library
+   before capturing another field. CSV exports measurements and scale source.
+7. Click Back up at the end of your session. Keep the console open until done.
+
+To use existing files, choose Calibrate microscope for a micrometer photo
+or Add photo for a sample. For other camera setups choose Count only.
+Use Calibration history to restore an earlier scale. Existing fields keep
+their saved scale until you choose Use latest scale and save a revision.
+
+Use Add photo for your own PNG, JPEG or WebP microscope images. Give each food
+and imaging setup a distinct target name. Keep all photos from one slide
+or session in the same set. Review even the fields that appear empty.
+
+The starter learned from published Chlorella images. It can make mistakes,
+especially with different optics, food, lighting, debris and clusters.
+It does not establish concentration or identify species.
+
+Run_Windows.cmd opens the separate full Streamlit analysis app for Python
+3.14. Select Particle Studio detector to use the saved center model there.
+See README.md for model performance, storage locations and backup recovery.
