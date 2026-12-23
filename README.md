@@ -2,7 +2,7 @@
 
 ## Repository download and validation
 
-This repository distributes Particle Studio 0.8.0 as `Brian_Particle_Toolkit_v0_8_0.zip`. Open that file on GitHub and choose **Download raw file**, then extract the entire archive into a new folder. The launchers, source, examples, models, tests and additional guides referenced below are inside the extracted folder, not at the repository root.
+This repository distributes Particle Studio 0.8.0 as `Brian_Particle_Toolkit_v0_8_0.zip`. Open that file on GitHub and choose **Download raw file**, then extract the entire archive into a new folder. The launchers, source, examples, models and tests are in the extracted folder. Copies of selected guides are also available at the repository root.
 
 The package records software checks using simulated 1920 x 1080 camera feeds in Chromium on Linux, including calibration, camera selection, review, saving and export. Earlier 0.7.0 checks included a Python 3.12 test suite and a supplied 4x micrometer photo. See [VALIDATION.md](VALIDATION.md) for methods, results and limitations; these records are not a claim that this repository upload was independently retested.
 
